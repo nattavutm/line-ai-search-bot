@@ -1,0 +1,14 @@
+{
+  "name": "line-ai-search-bot",
+  "version": "1.0.0",
+  "description": "LINE Bot that queries Cloudflare AI Search and replies via LINE Messaging API",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}

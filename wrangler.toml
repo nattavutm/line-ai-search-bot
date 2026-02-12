@@ -1,0 +1,12 @@
+name = "line-ai-search-bot"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+[vars]
+CF_ACCOUNT_ID = "13ebdde3f1c7214069372d80970c4b28"
+AI_SEARCH_NAME = "company-expiry-search"
+
+# ===== Secrets (ใช้ wrangler secret put) =====
+# LINE_CHANNEL_SECRET
+# LINE_CHANNEL_ACCESS_TOKEN
+# CF_AI_SEARCH_TOKEN
